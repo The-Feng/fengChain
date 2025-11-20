@@ -1,0 +1,36 @@
+name = "newfengchain-worker"
+main = "workers/src/index.ts"
+compatibility_date = "2025-01-09"
+workers_dev = true
+usage_model = "bundled"
+
+[vars]
+CHAIN_ID = "newfengchain-1"
+RPC_URL = "http://localhost:26657"
+REST_URL = "http://localhost:1317"
+
+[env.production]
+# 將以下值替換為實際 Cloudflare 帳號設定，或在 CI 中透過 wrangler 命令帶入
+account_id = "YOUR_ACCOUNT_ID"
+zone_id    = "YOUR_ZONE_ID"
+route      = "https://api.newfengchain.com/*"
+name = "newfengchain-worker"
+main = "workers/src/index.ts"
+compatibility_date = "2025-01-09"
+workers_dev = true
+usage_model = "bundled"
+
+# ===== 本地/預設環境變數 =====
+[vars]
+CHAIN_ID = "newfengchain-1"
+RPC_URL = "http://localhost:26657"
+REST_URL = "http://localhost:1317"
+
+# ===== 生產環境（Cloudflare）=====
+# 將以下值替換為各自帳號資訊，或在 CI 中以 `wrangler publish --account-id ...` 方式帶入
+[env.production]
+account_id = "YOUR_ACCOUNT_ID"
+zone_id    = "YOUR_ZONE_ID"
+route      = "https://api.newfengchain.com/*"
+
+

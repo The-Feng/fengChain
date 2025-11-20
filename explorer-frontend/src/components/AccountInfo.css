@@ -1,0 +1,90 @@
+.account-info {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 8px 0;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.detail-label {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.detail-value {
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.detail-value.address {
+  font-family: monospace;
+  word-break: break-all;
+  text-align: right;
+  max-width: 70%;
+  color: #667eea;
+}
+
+.balances {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.balance-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.balance-amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.balance-denom {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.no-balance {
+  color: #9ca3af;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .detail-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .detail-value.address {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .balances {
+    align-items: flex-start;
+  }
+}

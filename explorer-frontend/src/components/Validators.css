@@ -1,0 +1,33 @@
+.validators {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.validator-count {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.validator-name {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.tokens {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: monospace;
+}
+
+.commission {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.address-text {
+  font-family: monospace;
+  font-size: 12px;
+  color: #6b7280;
+}
